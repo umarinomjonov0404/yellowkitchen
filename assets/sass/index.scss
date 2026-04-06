@@ -1,0 +1,11 @@
+@import "./ui/veriables";
+@import "./ui/mixin";
+@import "./global";
+@import "./layout/header";
+
+@import './screens/intro';
+@import "./screens/restaurants";
+@import "./screens/nearest";
+@import "./screens/specialities";
+
+@import "./layout/footer";

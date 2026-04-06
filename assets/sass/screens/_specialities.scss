@@ -1,0 +1,130 @@
+.specialities{
+    padding: 70px 0px;
+
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+
+        &__el{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            .title{
+                @include content(300, $blue)
+            }
+
+            .link{
+                padding: 14px 24px;
+                border-radius: 4px;
+                background-color: #F2F4FA;
+                @include text(700, $dark-gray)
+            }
+        }
+
+        .swiper1{
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+
+            .swiper-slide{
+                width: 135px;
+                height: 135px;
+                padding: 24px 44px;
+                background-color: $white;
+                box-shadow: 0px 2px 16px 0px #3C3E4A14;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+
+                .swiper__slide__text{
+                    @include text(300, #313030)
+                }
+            }
+
+            .btns__prev1{
+                position: absolute;
+                left: -10px;
+                top: 50px;
+                z-index: 1;
+                width: 50px;
+                height: 50px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                box-shadow: 0px 8px 40px 0px #00000014;
+                border-radius: 50%;
+                background-color: $white;
+                font-size: 18px;
+                color: #9093A6;
+            }
+
+            .btns__next1{
+                position: absolute;
+                right: -10px;
+                top: 50px;
+                z-index: 1;
+                width: 50px;
+                height: 50px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                box-shadow: 0px 8px 40px 0px #00000014;
+                border-radius: 50%;
+                background-color: $white;
+                font-size: 18px;
+                color: #9093A6;
+            }
+        }
+
+        &__wrap{
+            margin-top: 20px;
+            display: flex;
+            padding: 50px 0px;
+            align-items: center;
+            justify-content: center;
+            background-image: url(../../img/home/specialities_9img.png);
+            gap: 80px;
+
+            .card{
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                align-items: center;
+                position: relative;
+
+                &__bold{
+                    width: 120px;
+                    height: 120px;
+                    border: 2px solid #B79C10;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 58px;
+                    color: #3F4255;
+                    z-index: 1;
+                }
+
+                &__bold::before{
+                    content: "";
+                    position: absolute;
+                    width: 120px;
+                    height: 120px;
+                    background-color: $yellow;
+                    border-radius: 50%;
+                    top: 20px;
+                    z-index: -2;
+                }
+
+                &__text{
+                    font-size: 24px;
+                    font-weight: 600;
+                    color: #3F4255;
+                }
+            }
+        }
+    }
+}

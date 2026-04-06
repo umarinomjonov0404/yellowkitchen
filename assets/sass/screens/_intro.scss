@@ -1,0 +1,89 @@
+.intro{
+    margin-top: 100px;
+    padding: 25px;
+
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        &__wrap{
+            display: flex;
+            justify-content: space-between;
+
+            .el{
+                transform: translateY(100px);
+                min-width: 300px;
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                gap: 90px;
+
+                &__title{
+                    @include title(300, $blue)
+                }
+
+                &__card{
+                    display: flex;
+                    gap: 25px;
+
+                    &__list{
+                        text-align: center;
+                        padding: 18px 24px;
+                        border: 2px solid $yellow;
+                        border-radius: 4px;
+
+                        .bold{
+                            @include text(700, $blue)
+                        }
+
+                        .text{
+                            font-size: 15px;
+                            font-weight: 400;
+                            color: $blue;
+                        }
+                    }
+                }
+            }
+
+            .img{
+                min-width: 300px;
+                flex: 1;
+
+                img{
+                    width: 650px;
+                    height: 650px;
+                }
+            }
+        }
+
+        &__item{
+            transform: translateX(-110px);
+            align-self: flex-start;
+            display: flex;
+            padding: 30px 0px 30px 100px;
+            background-color: $white;
+            box-shadow: 0px 8px 40px 0px #00000014;
+            justify-content: center;
+            align-items: center;
+
+            .card{
+                min-width: 300px;
+                flex: 1;
+                display: flex;
+                gap: 15px;
+                align-items: center;
+
+                &__img{
+                    width: 50px;
+                    height: 50px;
+                }
+
+                &__text{
+                    max-width: 200px;
+                    @include text(300, $blue)
+                }
+            }
+        }
+    }
+}

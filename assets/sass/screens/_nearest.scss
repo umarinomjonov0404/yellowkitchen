@@ -1,0 +1,54 @@
+.nearest{
+    padding: 80px 0px;
+    background-color: $gray;
+
+    &__content{
+        display: flex;
+        align-items: center;
+        padding: 0px 50px;
+        justify-content: space-between;
+
+        &__el{
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+
+            .title{
+                @include content(300, $blue)
+            }
+
+            .text{
+                max-width: 400px;
+                @include text(400, $blue)
+            }
+        }
+
+        &__item{
+            display: flex;
+            align-items: center;
+            gap: 5px;
+
+            .inp{
+                width: 335px;
+                height: 70px;
+                padding: 20px 10px 24px 50px;
+                font-size: 16px;
+                color: $dark-gray;
+                border-radius: 6px;
+            }
+
+            .btn{
+                padding: 26px 24px;
+                background-color: $yellow;
+                color: $dark-yellow;
+                border-radius: 4px;
+                transition: all 0.3s ease;
+            }
+
+            .btn:hover{
+                color: $white;
+                background-color: #9093A6;
+            }
+        }
+    }
+}
