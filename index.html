@@ -9,64 +9,80 @@
     <link rel="stylesheet" href="./assets/js/index.js">
 </head>
 <body>
-    <header class="headar">
-        <div class="container">
-            <nav class="headar__nav">
-                <a href="" class="headar__nav__logo">
-                    <img src="./assets/img/home/Logo.png" alt="" class="logo">
-                </a>
-                <div class="headar__nav__item">
-                    <div class="list">
-                        <span class="list__icon"><i class="fa-regular fa-user"></i></span>
-                        <a href="" class="list__link">Log in</a>
+    <header class="header">
+            <div class="container">
+                <nav class="header__nav">
+                    <a href="" class="header__nav__logo">
+                        <img src="./assets/img/home/Logo.png" alt="logo" />
+                    </a>
+                    <div class="header__nav__wrap">
+                        <a href="" class="link"><i class="fa-regular fa-user"></i> Log in</a>
+                        <a href="" class="link"><i class="fa-solid fa-cart-shopping"></i> 0</a>
+                        <div class="hamburger" id="hamburger">
+                            <div class="btn" id="menu"></div>
+                        </div>
                     </div>
-                    <div class="list">
-                        <a href="" class="list__icon"><i class="fa-solid fa-cart-shopping"></i></a>
-                        <p class="list__link">0</p>
-                    </div>
-                    <a href="" class="icon"><i class="fa-solid fa-bars"></i></a>
-                </div>
-            </nav>
-        </div>
+                    <aside class="header__nav__list">
+                        <div class="wrap">
+                            <a href="" class="link"><i class="fa-regular fa-user"></i> Log in</a>
+                            <a href="" class="link"><i class="fa-solid fa-cart-shopping"></i> 0</a>
+                        </div>
+                        <div class="number">
+                            <span class="number__icon"><i class="fa-solid fa-phone"></i></span>
+                            <div class="number__wrap">
+                                <a href="tel:+0800111126" class="number__wrap__tel">0800 111 126</a>
+                                <p class="number__wrap__time">8:00 - 22:00</p>
+                            </div>
+                        </div>
+                        <a href="" class="link">Delivery info</a>
+                        <a href="" class="link">About us</a>
+                        <a href="" class="link">Restaurants</a>
+                        <a href="" class="link">Specialities</a>
+                        <select name="" id="" class="lang">
+                            <option value="">English</option>
+                            <option value="">ru</option>
+                            <option value="">uz</option>
+                        </select>
+                    </aside>
+                </nav>
+            </div>
     </header>
     <main>
         <section class="intro">
-            <div class="container">
-                <div class="intro__content">
-                    <div class="intro__content__wrap">
-                        <div class="el">
-                            <h2 class="el__title">Your Food court at home</h2>
-                            <div class="el__card">
-                                <div class="el__card__list">
-                                    <b class="bold">Delivery</b>
-                                    <p class="text">Order in</p>
+                <div class="container">
+                    <div class="intro__content">
+                        <div class="intro__content__el">
+                            <h2 class="title">Your Food court at home</h2>
+                            <div class="wrap">
+                                <a href="" class="wrap__link">
+                                    <span>Delivery</span>
+                                    Order in
+                                </a>
+                                <a href="" class="wrap__link">
+                                    <span>Takeout</span>
+                                    Grab and go
+                                </a>
+                            </div>
+                            <div class="info">
+                                <div class="info__item">
+                                    <img class="info__item__img" src="./assets/img/home/intro_1img.png" alt="icon" />
+                                    <p class="info__item__text">delivery in all paris in less than 30 minutes</p>
                                 </div>
-                                <div class="el__card__list">
-                                    <b class="bold">Takeout</b>
-                                    <p class="text">Grab and go</p>
+                                <div class="info__item">
+                                    <img class="info__item__img" src="./assets/img/home/intro_2img.png" alt="icon" />
+                                    <p class="info__item__text">Free delivery from 29 euros</p>
+                                </div>
+                                <div class="info__item">
+                                    <img class="info__item__img" src="./assets/img/home/intro_3img.png" alt="icon" />
+                                    <p class="info__item__text">Only fresh and French products</p>
                                 </div>
                             </div>
                         </div>
-                        <div class="img">
-                            <img src="./assets/img/home/intro__img.png" alt="">
-                        </div>
-                    </div>
-                    <div class="intro__content__item">
-                        <div class="card">
-                            <img src="./assets/img/home/intro_1img.png" alt="" class="card__img">
-                            <p class="card__text">delivery in all paris in less than 30 minutes</p>
-                        </div>
-                        <div class="card">
-                            <img src="./assets/img/home/intro_2img.png" alt="" class="card__img">
-                            <p class="card__text">Free delivery from 29 euros</p>
-                        </div>
-                        <div class="card">
-                            <img src="./assets/img/home/intro_3img.png" alt="" class="card__img">
-                            <p class="card__text">Only fresh and French products</p>
+                        <div class="intro__content__img">
+                            <img src="./assets/img/home/intro__img.png" class="pizza" alt="pizza" />
                         </div>
                     </div>
                 </div>
-            </div>
         </section>
         <section class="restaurants">
             <div class="container">
@@ -246,7 +262,29 @@
                 </div>
             </div>
         </section>
-
+        <section class="iframe">
+            <div class="container">
+                <div class="iframe__content">
+                    <iframe class="iframe__content__maps" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d390.70893124682726!2d72.35735756613136!3d40.7535285552411!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2s!4v1775581311041!5m2!1sen!2s" width="600" height="450" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+        <section class="kitchen">
+            <div class="container">
+                <div class="kitchen__content">
+                    <h2 class="kitchen__content__title">#YellowKitchensa <a href=""> in instagram</a></h2>
+                    <div class="kitchen__content__wrap">
+                        <img src="./assets/img/home/kitchen_1img.png" alt="" class="img">
+                        <img src="./assets/img/home/kitchen_2img.png" alt="" class="img">
+                        <img src="./assets/img/home/kitchen_3img.png" alt="" class="img">
+                        <img src="./assets/img/home/kitchen_4img.png" alt="" class="img">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div id="scrollUp" class="scrollUp">
+            <span>&uarr;</span>
+        </div>
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
         <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
         <script src="./assets/js/index.js"></script>

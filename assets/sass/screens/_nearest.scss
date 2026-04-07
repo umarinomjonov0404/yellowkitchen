@@ -7,6 +7,17 @@
         align-items: center;
         padding: 0px 50px;
         justify-content: space-between;
+        
+        @media (max-width: 991px){
+            flex-direction: column;
+            gap: 30px;
+            align-items: stretch;
+            justify-content: center;
+        }
+
+        @media (max-width: 575px){
+            padding: 0px 20px;
+        }
 
         &__el{
             display: flex;
@@ -35,6 +46,11 @@
                 font-size: 16px;
                 color: $dark-gray;
                 border-radius: 6px;
+
+                @media (max-width: 575px){
+                    padding: 10px 10px 10px 20px;
+                    height: 60px;
+                }
             }
 
             .btn{
@@ -43,6 +59,10 @@
                 color: $dark-yellow;
                 border-radius: 4px;
                 transition: all 0.3s ease;
+
+                @media (max-width: 575px){
+                    padding: 21px;
+                }
             }
 
             .btn:hover{

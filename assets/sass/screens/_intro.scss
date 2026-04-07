@@ -1,88 +1,120 @@
-.intro{
+.intro {
     margin-top: 100px;
-    padding: 25px;
-
-    &__content{
+    padding: 30px 0;
+    background-color: $white;
+    &__content {
         display: flex;
-        flex-direction: column;
-        gap: 20px;
+        position: relative;
+        gap: 50px;
 
-        &__wrap{
+        @media (max-width: 991px) {
+            flex-direction: column-reverse;
+            gap: 0;
+        }
+        &__el {
+            margin-top: 50px;
+            min-width: 300px;
+            flex: 1;
             display: flex;
-            justify-content: space-between;
+            flex-direction: column;
+            gap: 80px;
 
-            .el{
-                transform: translateY(100px);
-                min-width: 300px;
-                flex: 1;
+            @media (max-width: 991px) {
+                gap: 30px;
+            }
+            .title {
+                max-width: 500px;
+                @include title($gray, 300);
+            }
+            .wrap {
                 display: flex;
-                flex-direction: column;
-                gap: 90px;
+                gap: 25px;
+                &__link {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    padding: 18px 36px;
+                    border: 2px solid $yellow;
+                    color: #3F4255;
+                    font-size: 12px;
+                    font-weight: 400;
+                    border-radius: 4px;
+                    span {
+                        @include text(700, #3F4255);
+                    }
+                }
+            }
+            .info {
+                position: absolute;
+                left: 0;
+                bottom: 0;
+                transform: translateY(50%);
+                box-shadow: $shadow;
+                background-color: $white;
+                display: flex;
+                align-items: center;
+                gap: 40px;
+                padding: 30px;
+                border-radius: 5px;
 
-                &__title{
-                    @include title(300, $blue)
+                @media (max-width: 1199px) {
+                    padding: 20px;
+                    transform: translateY(100%);
+                    gap: 20px;
                 }
 
-                &__card{
+                @media (max-width: 991px) {
+                    position: static;
+                    transform: translateY(0%);
+                    gap: 20px;
+                }
+                @media (max-width: 767px) {
+                    flex-wrap: wrap;
+                }
+
+                &__item {
                     display: flex;
-                    gap: 25px;
+                    align-items: center;
+                    gap: 15px;
 
-                    &__list{
-                        text-align: center;
-                        padding: 18px 24px;
-                        border: 2px solid $yellow;
-                        border-radius: 4px;
-
-                        .bold{
-                            @include text(700, $blue)
-                        }
-
-                        .text{
-                            font-size: 15px;
-                            font-weight: 400;
-                            color: $blue;
+                    @media (max-width: 991px) {
+                        gap: 10px;
+                    }
+                    &__img {
+                        width: 48px;
+                        height: 48px;
+                        object-fit: contain;
+                    }
+                    &__text {
+                        max-width: 200px;
+                        @include text($gray, 400);
+                    }
+                    &:nth-child(2) {
+                        .info__item__text {
+                            max-width: 120px;
                         }
                     }
                 }
             }
-
-            .img{
-                min-width: 300px;
-                flex: 1;
-
-                img{
-                    width: 650px;
-                    height: 650px;
+        }
+        &__img {
+            min-width: 300px;
+            flex: 1;
+            position: relative;
+            .rucola {
+                width: 120px;
+                height: 170px;
+                object-fit: cover;
+                position: absolute;
+                left: 0;
+                bottom: 0;
+                transform: translate(-70%, -30%);
+                @media (max-width: 575px) {
+                    display: none;
                 }
             }
-        }
-
-        &__item{
-            transform: translateX(-110px);
-            align-self: flex-start;
-            display: flex;
-            padding: 30px 0px 30px 100px;
-            background-color: $white;
-            box-shadow: 0px 8px 40px 0px #00000014;
-            justify-content: center;
-            align-items: center;
-
-            .card{
-                min-width: 300px;
-                flex: 1;
-                display: flex;
-                gap: 15px;
-                align-items: center;
-
-                &__img{
-                    width: 50px;
-                    height: 50px;
-                }
-
-                &__text{
-                    max-width: 200px;
-                    @include text(300, $blue)
-                }
+            .pizza {
+                width: 100%;
             }
         }
     }

@@ -1,5 +1,5 @@
 .restaurants{
-    padding: 40px;
+    padding: 100px 0px;
 
     &__content{
         display: flex;
@@ -26,6 +26,10 @@
         .swiper{
             position: relative;
             width: 100%;
+
+            @media (max-width: 575px){
+                width: 70%;
+            }
 
             .swiper__slide__img{
                 width: 295px;

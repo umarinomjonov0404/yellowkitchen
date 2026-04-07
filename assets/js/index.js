@@ -95,3 +95,52 @@ const swiper1 = new Swiper('.swiper1', {
         prevEl: '.btns__prev1',
     },
 });
+
+document.addEventListener('DOMContentLoaded', function () {
+    const scrollUpButton = document.getElementById('scrollUp');
+
+    if (!scrollUpButton) {
+        return;
+    }
+
+    const handleScroll = () => {
+        const scrollY = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+        const threshold = 10;
+        if (scrollY > threshold) {
+            scrollUpButton.classList.add('visible');
+        } else {
+            scrollUpButton.classList.remove('visible');
+        }
+    };
+
+    const scrollToTop = () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth',
+        });
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    document.addEventListener('scroll', handleScroll, { passive: true });
+    scrollUpButton.addEventListener('click', scrollToTop);
+    handleScroll();
+});
+
+const hamburger = document.getElementById('hamburger');
+const menu = document.getElementById('menu');
+const list = document.querySelector('.header__nav__list');
+const opacity = document.querySelector('.opacity');
+
+hamburger.onclick = () => {
+    menu.classList.toggle('activeHam');
+    list.classList.toggle('listAct');
+    opacity.classList.toggle('opacityAct');
+    document.body.style.overflow = document.body.style.overflow === 'hidden' ? 'auto' : 'hidden';
+};
+
+opacity.onclick = () => {
+    menu.classList.remove('activeHam');
+    list.classList.remove('listAct');
+    opacity.classList.remove('opacityAct');
+    document.body.style.overflow = 'auto';
+};x``

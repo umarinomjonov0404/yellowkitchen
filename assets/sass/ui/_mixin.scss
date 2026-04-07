@@ -8,6 +8,16 @@
     font-size: 36px;
     font-weight: $weight;
     color: $color;
+
+    @media (max-width: 767px){
+        font-size: 34px;
+    }
+}
+
+@mixin icon($color, $weight) {
+    font-size: 25px;
+    font-weight: $weight;
+    color: $color;
 }
 
 @mixin card_text($weight, $color){
@@ -21,3 +31,4 @@
     font-weight: $weight;
     color: $color;
 }
+

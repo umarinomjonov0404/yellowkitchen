@@ -1,0 +1,32 @@
+.kitchen{
+    padding: 30px;
+
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        &__title{
+            @include content(300, $black);
+            
+            a{
+                color: $dark_gray;
+            }
+        }
+
+        &__wrap{
+            display: flex;
+            align-items: center;
+            gap: 25px;
+
+            @media (max-width: 991px){
+            flex-wrap: wrap;
+        }
+
+            .img{
+                width: 300px;
+                height: 300px;
+            }
+        }
+    }
+}

@@ -1,5 +1,5 @@
 .specialities{
-    padding: 70px 0px;
+    padding: 40px 0px;
 
     &__content{
         display: flex;
@@ -86,7 +86,13 @@
             align-items: center;
             justify-content: center;
             background-image: url(../../img/home/specialities_9img.png);
+            background-repeat: no-repeat;
+            background-size: cover;
             gap: 80px;
+
+            @media (max-width: 991px) {
+                flex-wrap: wrap;
+            }
 
             .card{
                 display: flex;
@@ -106,6 +112,10 @@
                     font-size: 58px;
                     color: #3F4255;
                     z-index: 1;
+
+                    @media (max-width: 767px){
+                        font-size: 48px;
+                    }
                 }
 
                 &__bold::before{

@@ -1,59 +1,162 @@
-.headar{
+.header {
     position: fixed;
     width: 100%;
     height: 100px;
-    padding: 20px;
     background-color: $white;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid $gray;
     z-index: 999;
-
-    &__nav{
+    &__nav {
         display: flex;
         align-items: center;
         justify-content: space-between;
-
-        &__logo{
-            width: 180px;
+        &__logo {
+            width: 185px;
             height: 25px;
-
-            .logo{
-                width: 190px;
-                height: 24px;
-                object-fit: cover;
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
             }
         }
-
-        &__item{
+        &__wrap {
             display: flex;
-            align-items: center;
             gap: 45px;
-
-            .list{
-                display: flex;
-                gap: 4px;
-                align-items: center;
-
-                &__icon{
-                    font-size: 18px;
-                    color: $dark-gray;
-                }
-
-                &__link{
-                    @include text(700, $dark-gray)
+            align-items: center;
+            .link {
+                @include text(500, $text);
+                @media (max-width: 575px) {
+                    display: none;
                 }
             }
 
-            .icon{
-                font-size: 22px;
-                width: 50px;
-                height: 50px;
-                padding: 12px;
-                box-shadow: 0px 8px 40px 0px #00000014;
-                color: $dark-gray;
-                border-radius: 50%;
+            .hamburger {
+                width: 35px;
+                height: 35px;
+                background-color: $white;
                 display: flex;
-                align-items: center;
                 justify-content: center;
+                align-items: center;
+                border-radius: 50%;
+                cursor: pointer;
+                box-shadow: $shadow;
+                position: relative;
+                .btn {
+                    display: block;
+                    width: 20px;
+                    height: 2.5px;
+                    background-color: $text;
+                    border-radius: 5px;
+                    transition: all 0.5s ease-in-out;
+
+                    &:before {
+                        content: '';
+                        position: absolute;
+                        width: 20px;
+                        height: 2.5px;
+                        background-color: $text;
+                        border-radius: 5px;
+                        transition: all 0.5s ease-in-out;
+                        box-shadow: 0 2px 5px rgba(121, 121, 121, 0.2);
+                        transform: translateY(-7px);
+                    }
+
+                    &:after {
+                        content: '';
+                        position: absolute;
+                        width: 20px;
+                        height: 2.5px;
+                        background-color: $text;
+                        border-radius: 5px;
+                        transition: all 0.5s ease-in-out;
+                        box-shadow: 0 2px 5px rgba(138, 138, 138, 0.2);
+                        transform: translateY(7px);
+                    }
+                }
+            }
+        }
+        &__list {
+            transform: translateX(100%);
+            width: 485px;
+            height: 100vh;
+            top: 100px;
+            right: 0;
+            display: flex;
+            align-items: flex-end;
+            flex-direction: column;
+            position: absolute;
+            background-color: $white;
+            padding: 25px;
+            box-shadow: $shadow;
+            transition: $tr;
+
+            @media (max-width: 575px) {
+                width: 80vw;
+            }
+            .wrap {
+                display: flex;
+                width: 100%;
+                gap: 25px;
+                border-bottom: 1px solid $light-gray;
+                @media (max-width: 575px) {
+                    gap: 15px;
+                }
+                margin-bottom: 25px;
+                .link {
+                    border-bottom: 0;
+                    white-space: nowrap;
+                }
+            }
+            .number {
+                width: 100%;
+                display: flex;
+                gap: 15px;
+                &__icon {
+                    @include icon($text, 500);
+                }
+                &__wrap {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                    &__tel {
+                        @include text(500, $black);
+                    }
+                    &__time {
+                        font-size: 12px;
+                        color: $text;
+                    }
+                }
+            }
+            .link {
+                width: 100%;
+                @include text(700, $text);
+                padding: 20px;
+                padding-left: 0;
+                border-bottom: 1px solid $light-gray;
+            }
+            .lang {
+                margin-top: 25px;
+                border: 0;
+                @include text(500, $text);
             }
         }
     }
+}
+
+.activeHam {
+    transform: translateX(-50px);
+    background-color: transparent !important;
+
+    &:before {
+        transform: rotate(45deg) translate(35px, -35px) !important;
+    }
+
+    &:after {
+        transform: rotate(-45deg) translate(35px, 35px) !important;
+    }
+}
+
+.listAct {
+    transform: translateX(0) !important;
 }
